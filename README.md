@@ -47,3 +47,7 @@ print(result.score, result.is_disinformation, result.technique_names)
 ## Дані в репозиторії
 
 У `Propaganda_lib/data/` лежать SQLite-бази з результатами збору й аналізу. Секрети (`.env`, сесія Telegram) і віртуальне середовище в репозиторій не входять.
+
+## Ліцензія
+
+[MIT](LICENSE)
