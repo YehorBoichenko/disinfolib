@@ -1,0 +1,18 @@
+# secrets & sessions
+.env
+*.session
+*.session-journal
+# environments & caches
+venv/
+__pycache__/
+*.pyc
+.idea/
+# databases & logs
+*.db
+*.db-shm
+*.db-wal
+*.log
+# grafana runtime/binary plugins
+data/
+Propaganda_lib/grafana/plugins/
+Propaganda_lib/data/

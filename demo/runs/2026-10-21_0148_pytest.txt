@@ -1,0 +1,4 @@
+# 2026-10-21 01:48:21  cmd: pytest -q demo/demo_disinfolib.py
+....                                                                     [100%]
+4 passed in 1.41s
+# exit=0

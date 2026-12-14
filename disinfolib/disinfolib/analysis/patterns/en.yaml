@@ -1,0 +1,301 @@
+# ============================================================
+# disinfolib — propaganda and disinformation patterns (ENGLISH)
+# ============================================================
+# Theoretical basis:
+#   - Institute for Propaganda Analysis (1937) — 7 classical techniques
+#   - Jacques Ellul "Propaganda" (1965)
+#   - NATO StratCom Centre of Excellence
+#   - Jowett & O'Donnell "Propaganda and Persuasion" (2012)
+#
+# SELECTION PRINCIPLES:
+#   1. Detect TECHNIQUE (how it's said), not CONTENT (what position is taken).
+#   2. No political position is a propaganda marker in itself.
+#   3. A marker is valid if it reproduces a linguistic manipulation device,
+#      not if it reflects the curator's editorial stance.
+# ============================================================
+
+version: "2.0"
+language: "en"
+
+techniques:
+
+  name_calling:
+    label: "Name Calling"
+    weight: 1.2
+    score_per_match: 0.12
+    max_score: 0.50
+    markers:
+      - "libtard"
+      - "snowflake"
+      - "fascist"
+      - "communist"
+      - "radical"
+      - "extremist"
+      - "traitor"
+      - "puppet"
+      - "shill"
+      - "stooge"
+      - "useful idiot"
+      - "brainwashed"
+      - "sheep"
+      - "sheeple"
+      - "fifth column"
+      - "enemy of the people"
+      - "globalist"
+
+  glittering_generalities:
+    label: "Glittering Generalities (vague concepts)"
+    weight: 0.9
+    score_per_match: 0.10
+    max_score: 0.35
+    phrases:
+      - "our values"
+      - "Western values"
+      - "democratic values"
+      - "traditional values"
+      - "family values"
+      - "our way of life"
+      - "the free world"
+      - "the civilized world"
+      - "the whole world supports"
+      - "the entire world stands with"
+      - "the soul of the nation"
+      - "the spirit of the people"
+      - "truth will prevail"
+      - "the right side of history"
+      - "our civilization"
+
+  bandwagon:
+    label: "Bandwagon (appeal to majority)"
+    weight: 1.0
+    score_per_match: 0.13
+    max_score: 0.40
+    phrases:
+      - "everyone knows"
+      - "any reasonable person"
+      - "every sane person"
+      - "no one doubts"
+      - "society has already decided"
+      - "the people have chosen"
+      - "most people understand"
+      - "it's common knowledge"
+      - "nobody in their right mind"
+      - "only an idiot doesn't understand"
+      - "only the blind can't see"
+      - "no serious person questions"
+      - "the consensus is clear"
+
+  appeal_to_authority:
+    label: "Appeal to Authority (without evidence)"
+    weight: 0.8
+    score_per_match: 0.10
+    max_score: 0.30
+    phrases:
+      - "experts say"
+      - "experts claim"
+      - "leading experts"
+      - "scientists have proven"
+      - "studies confirm"
+      - "analysts believe"
+      - "sources say"
+      - "anonymous sources"
+      - "insiders say"
+      - "well-informed sources"
+      - "according to reliable sources"
+      - "as everyone in the know understands"
+      - "obvious to any expert"
+
+  whataboutism:
+    label: "Whataboutism (deflection)"
+    weight: 1.2
+    score_per_match: 0.20
+    max_score: 0.50
+    phrases:
+      - "what about"
+      - "but what about"
+      - "look at yourselves"
+      - "you yourself"
+      - "who are you to"
+      - "where were you when"
+      - "pot calling the kettle"
+      - "no better than"
+      - "compare that to"
+      - "what about when they"
+
+  appeal_to_fear:
+    label: "Appeal to Fear"
+    weight: 1.1
+    score_per_match: 0.09
+    max_score: 0.45
+    markers:
+      - "apocalypse"
+      - "extinction"
+      - "annihilation"
+    phrases:
+      - "last chance"
+      - "before it's too late"
+      - "running out of time"
+      - "irreversible consequences"
+      - "catastrophe is inevitable"
+      - "collapse is inevitable"
+      - "threatens our existence"
+      - "threat to survival"
+      - "will be destroyed"
+      - "we will not survive"
+      - "existential threat"
+
+  loaded_language:
+    label: "Loaded Language"
+    weight: 1.0
+    score_per_match: 0.08
+    max_score: 0.40
+    markers:
+      - "nightmare"
+      - "atrocity"
+      - "catastrophe"
+      - "tragedy"
+      - "crime"
+      - "criminal"
+      - "disgrace"
+      - "disgusting"
+      - "despicable"
+      - "vile"
+      - "traitor"
+      - "betrayal"
+      - "enemy"
+      - "aggressor"
+      - "genocide"
+      - "nazi"
+      - "fascist"
+      - "terrorist"
+      - "liar"
+      - "manipulator"
+
+  black_white:
+    label: "Black-and-White Fallacy"
+    weight: 1.0
+    score_per_match: 0.15
+    max_score: 0.40
+    phrases:
+      - "no middle ground"
+      - "no compromise"
+      - "either with us or against us"
+      - "friend or enemy"
+      - "patriot or traitor"
+      - "either you support or"
+      - "who is not with us"
+      - "a clear choice"
+      - "only two positions"
+      - "there is no third option"
+
+  absolute_judgment:
+    label: "Absolute Group Judgment"
+    weight: 1.3
+    score_per_match: 0.18
+    max_score: 0.55
+    phrases:
+      - "all russians"
+      - "every russian"
+      - "all ukrainians"
+      - "this nation by its very nature"
+      - "it's in their blood"
+      - "genetically predisposed"
+      - "slave mentality"
+      - "nation of slaves"
+      - "nation of terrorists"
+      - "they're all the same"
+      - "this race"
+      - "by their very nature"
+      - "all immigrants"
+      - "these people always"
+
+  dehumanization:
+    label: "Dehumanization"
+    weight: 1.4
+    score_per_match: 0.20
+    max_score: 0.60
+    markers:
+      - "subhuman"
+      - "vermin"
+      - "cockroaches"
+      - "parasites"
+      - "plague"
+      - "infestation"
+      - "animals"
+      - "beasts"
+      - "savages"
+      - "barbarians"
+      - "monsters"
+      - "creatures"
+      - "filth"
+
+  cult_of_personality:
+    label: "Cult of Personality"
+    weight: 1.2
+    score_per_match: 0.20
+    max_score: 0.50
+    phrases:
+      - "father of the nation"
+      - "savior of the nation"
+      - "messiah"
+      - "chosen by destiny"
+      - "great leader"
+      - "visionary leader"
+      - "our protector and pillar"
+      - "without him everything would collapse"
+      - "national messiah"
+
+  defeat_euphemisms:
+    label: "Defeat Euphemisms"
+    weight: 1.1
+    score_per_match: 0.18
+    max_score: 0.45
+    phrases:
+      - "strategic withdrawal"
+      - "tactical repositioning"
+      - "redeployment of forces"
+      - "planned pullback"
+      - "straightening the front line"
+      - "goodwill gesture"
+      - "going according to plan"
+      - "in accordance with the plan"
+
+  silencing_dissent:
+    label: "Silencing Dissent Through Discrediting"
+    weight: 1.1
+    score_per_match: 0.15
+    max_score: 0.45
+    phrases:
+      - "playing into the enemy's hands"
+      - "working for the enemy"
+      - "foreign-funded"
+      - "enemy narrative"
+      - "fifth column"
+      - "traitors among us"
+      - "subversive activity"
+      - "destructive criticism during"
+      - "foreign agent"
+
+manipulative_patterns:
+  label: "Manipulative Linguistic Patterns"
+  weight: 1.1
+  score_per_match: 0.12
+  max_score: 0.40
+  regex:
+    - "so[,\\s]+(?:obviously|clearly|it's clear|it follows)"
+    - "from this (?:follows|we can see|it's obvious)"
+    - "this (?:proves|confirms|shows)[,\\s]+that"
+    - "the fact (?:remains|is (?:that))"
+    - "(?:anyone|everyone|any) (?:reasonable|sane|normal) person (?:knows|sees|understands)"
+    - "only (?:a fool|an idiot|the blind|the naive) (?:can't|doesn't|would fail to)"
+    - "(?:everyone|all people) (?:already know|understand|can see|agree)"
+    - "(?:no one|nobody) (?:serious|reasonable|sane) (?:doubts|denies|questions)"
+    - "(?:real|true|hidden|suppressed) (?:truth|agenda|reason|program)"
+    - "(?:they|those who) (?:hide|conceal|don't want you to know)"
+    - "(?:conspiracy|secret plan|secret agreement)"
+    - "(?:behind the scenes|in reality|in actual fact)"
+    - "isn't it (?:obvious|clear)\\s"
+    - "don't you (?:see|understand|know)\\s"
+    - "how can (?:anyone|you|they) (?:still|possibly)"
+    - "(?:obviously|undeniably|indisputably)[,\\s]+(?:this|that|it)"
+    - "(?:requires|needs) no (?:proof|explanation|evidence)"

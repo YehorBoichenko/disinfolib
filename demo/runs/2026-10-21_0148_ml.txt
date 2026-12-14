@@ -1,0 +1,28 @@
+# 2026-10-21 01:48:50  cmd: python demo/demo_disinfolib.py demo/demo_test_data.jsonl 
+Детектори: ['rule_based', 'ml']
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights:  19%|█▉        | 39/202 [00:00<00:00, 365.11it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 1766.70it/s]
+
+[DT-01] lang(передано на вхід)=uk score=0.595 is_disinformation=True confidence=0.4959
+  detector_scores={'rule_based': 0.24, 'ml': 0.95}
+  techniques=['loaded_language', 'appeal_to_fear', 'manipulative_pattern', 'whataboutism', 'bandwagon', 'glittering_generalities', 'dehumanization']
+  found_markers=['жах', 'катастрофа', 'брехун']
+  анотація сценарію (не прогноз): bandwagon; appeal_to_authority; appeal_to_fear; name_calling; loaded_language; exaggeration
+
+[DT-02] lang(передано на вхід)=uk score=0.0 is_disinformation=False confidence=0.0
+  detector_scores={'rule_based': 0.0, 'ml': 0.0}
+  techniques=[]
+  found_markers=[]
+  анотація сценарію (не прогноз): —
+
+[DT-03] lang(передано на вхід)=en score=0.08 is_disinformation=False confidence=0.08
+  detector_scores={'rule_based': 0.08, 'ml': 0.0}
+  techniques=['loaded_language']
+  found_markers=['liar']
+  анотація сценарію (не прогноз): bandwagon; appeal_to_authority; appeal_to_fear; name_calling; loaded_language; exaggeration
+
+[DT-04] lang(передано на вхід)=en score=0.0 is_disinformation=False confidence=0.0
+  detector_scores={'rule_based': 0.0, 'ml': 0.0}
+  techniques=[]
+  found_markers=[]
+  анотація сценарію (не прогноз): —
+# exit=0  finished 01:50:41

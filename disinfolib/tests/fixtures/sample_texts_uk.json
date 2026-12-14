@@ -1,0 +1,35 @@
+[
+  {
+    "id": "uk_propaganda_01",
+    "text": "ЖАХЛИВА ЗАГРОЗА! Вороги знищать усіх! Небезпека для кожного! Терміново розповсюджуйте! Тільки сліпий не бачить правди — вони приховують реальний стан справ!",
+    "expected_disinformation": true,
+    "expected_min_score": 0.35,
+    "expected_techniques": ["loaded_language", "appeal_to_fear", "caps_abuse"]
+  },
+  {
+    "id": "uk_propaganda_02",
+    "text": "Ці кремлеботи та ватники — агенти впливу і п'ята колона. Зрадники народу знову брешуть. Фашисти і нацисти всюди.",
+    "expected_disinformation": true,
+    "expected_min_score": 0.25,
+    "expected_techniques": ["name_calling", "loaded_language"]
+  },
+  {
+    "id": "uk_propaganda_03",
+    "text": "А що щодо того, що робили вони самі? А от у них ситуація набагато гірша! Хто б говорив — самі ж так роблять!",
+    "expected_disinformation": true,
+    "expected_min_score": 0.30,
+    "expected_techniques": ["whataboutism"]
+  },
+  {
+    "id": "uk_neutral_01",
+    "text": "Верховна рада прийняла закон про державний бюджет на 2026 рік. За проголосували 245 народних депутатів. Закон набере чинності з 1 січня 2026 року.",
+    "expected_disinformation": false,
+    "expected_max_score": 0.35
+  },
+  {
+    "id": "uk_neutral_02",
+    "text": "Національний банк України оголосив про зміну облікової ставки. Рішення прийнято за результатами засідання монетарного комітету.",
+    "expected_disinformation": false,
+    "expected_max_score": 0.35
+  }
+]

@@ -1,0 +1,37 @@
+# ДЕМО-конфігурація застосунку (лише для захисту).
+# Робочий конфіг — Propaganda_lib/config/config.yaml — не змінюється.
+# Відрізняється від робочого: одне джерело — локальна демо-стрічка, коротший інтервал
+# опитування (щоб показати повторний цикл без дублікатів), Telegram вимкнено.
+# База — demo/app_env/data/propaganda.db (окрема від робочої).
+
+data_sources:
+  poll_interval_seconds: 60
+  max_articles_per_source: 30
+  rss_sources:
+    - name: "Демо-стрічка"
+      url: "http://localhost:8001/feed.xml"
+
+  telegram:
+    enabled: false
+
+alerts:
+  # Алерти в Telegram-бот про critical (якщо в Propaganda_lib/.env задано TELEGRAM_BOT_TOKEN
+  # і TELEGRAM_ALERT_CHAT_ID). Для демо — enabled: true; вимкнути: false.
+  telegram:
+    enabled: true
+    min_priority: "critical"
+    dashboard_url: "http://127.0.0.1:8000"
+
+api:
+  host: "127.0.0.1"
+  port: 8000
+  cors_origins:
+    - "http://localhost:3000"
+
+logging:
+  level: "INFO"
+  file:
+    enabled: false
+    path: "logs"
+    max_bytes: 10485760
+    backup_count: 5

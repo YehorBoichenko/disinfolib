@@ -1,0 +1,45 @@
+# 2026-10-21 01:48:47  cmd: python demo/demo_disinfolib.py demo/demo_test_data.jsonl --auto-lang --rules-only --ids DT-01,DT-02,DT-03,DT-04,DT-05,DT-06,DT-11
+TextAnalyzer: детектори=['rule_based']
+
+[DT-01] lang(у розмітці)=uk lang(визначено)=uk score=0.24 is_disinformation=False confidence=0.24
+  detector_scores={'rule_based': 0.24}
+  techniques=['loaded_language']
+  found_markers=['жах', 'катастрофа', 'брехун']
+  анотація сценарію (не прогноз): bandwagon; appeal_to_authority; appeal_to_fear; name_calling; loaded_language; exaggeration
+
+[DT-02] lang(у розмітці)=uk lang(визначено)=uk score=0.0 is_disinformation=False confidence=0.0
+  detector_scores={'rule_based': 0.0}
+  techniques=[]
+  found_markers=[]
+  анотація сценарію (не прогноз): —
+
+[DT-03] lang(у розмітці)=en lang(визначено)=en score=0.08 is_disinformation=False confidence=0.08
+  detector_scores={'rule_based': 0.08}
+  techniques=['loaded_language']
+  found_markers=['liar']
+  анотація сценарію (не прогноз): bandwagon; appeal_to_authority; appeal_to_fear; name_calling; loaded_language; exaggeration
+
+[DT-04] lang(у розмітці)=en lang(визначено)=en score=0.0 is_disinformation=False confidence=0.0
+  detector_scores={'rule_based': 0.0}
+  techniques=[]
+  found_markers=[]
+  анотація сценарію (не прогноз): —
+
+[DT-05] lang(у розмітці)=ru lang(визначено)=ru score=0.24 is_disinformation=False confidence=0.24
+  detector_scores={'rule_based': 0.24}
+  techniques=['loaded_language']
+  found_markers=['ужас', 'катастрофа', 'лжец']
+  анотація сценарію (не прогноз): bandwagon; appeal_to_authority; appeal_to_fear; name_calling; loaded_language; exaggeration
+
+[DT-06] lang(у розмітці)=ru lang(визначено)=ru score=0.0 is_disinformation=False confidence=0.0
+  detector_scores={'rule_based': 0.0}
+  techniques=[]
+  found_markers=[]
+  анотація сценарію (не прогноз): —
+
+[DT-11] lang(у розмітці)=mixed-uk-ru lang(визначено)=uk score=0.0 is_disinformation=False confidence=0.0
+  detector_scores={'rule_based': 0.0}
+  techniques=[]
+  found_markers=[]
+  анотація сценарію (не прогноз): bandwagon; appeal_to_authority; appeal_to_fear
+# exit=0  finished 01:48:50

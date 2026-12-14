@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Disinfolib demo feed</title>
+    <link>http://localhost:8001/</link>
+    <description>Контрольована демо-стрічка (вигадані тексти)</description>
+    <language>uk</language>
+    <lastBuildDate>Tue, 20 Oct 2026 22:49:17 +0000</lastBuildDate>
+    <item>
+      <title>Демо: міська рада затвердила графік ремонту шкіл</title>
+      <link>http://localhost:8001/items/dt-02.html</link>
+      <guid isPermaLink="true">http://localhost:8001/items/dt-02.html</guid>
+      <pubDate>Tue, 20 Oct 2026 22:35:17 +0000</pubDate>
+      <description>У понеділок міська рада затвердила графік ремонту трьох шкіл у Подільському районі. Роботи планують завершити до кінця грудня, а фінансування передбачено в міському бюджеті на поточний рік. Батьків поінформують про тимчасові зміни розкладу через шкільні чати.</description>
+    </item>
+    <item>
+      <title>Демо: «Усі вже давно зрозуміли правду»</title>
+      <link>http://localhost:8001/items/dt-01.html</link>
+      <guid isPermaLink="true">http://localhost:8001/items/dt-01.html</guid>
+      <pubDate>Tue, 20 Oct 2026 22:37:17 +0000</pubDate>
+      <description>Усі вже давно зрозуміли правду, і тільки наївні досі вірять офіційним заявам. Анонімні експерти попереджають: якщо нічого не зробити просто зараз, місто чекає справжня катастрофа. Ці жалюгідні брехуни знову намагаються приховати від вас жахливу реальність!</description>
+    </item>
+    <item>
+      <title>Demo: Everyone already knows the truth</title>
+      <link>http://localhost:8001/items/dt-03.html</link>
+      <guid isPermaLink="true">http://localhost:8001/items/dt-03.html</guid>
+      <pubDate>Tue, 20 Oct 2026 22:39:17 +0000</pubDate>
+      <description>Everyone with a brain already knows the truth, and only fools still trust the official reports. Unnamed experts warn that if we do nothing right now, total disaster will destroy our town. These pathetic liars are hiding the horrifying reality from you!</description>
+    </item>
+    <item>
+      <title>Демо: нічна атака на місто</title>
+      <link>http://localhost:8001/items/dt-07.html</link>
+      <guid isPermaLink="true">http://localhost:8001/items/dt-07.html</guid>
+      <pubDate>Tue, 20 Oct 2026 22:41:17 +0000</pubDate>
+      <description>Унаслідок нічної атаки на місто загинули двоє людей, ще п&#x27;ятеро дістали поранення, повідомила обласна адміністрація. Рятувальники працювали на місці до ранку. Це важка ніч для громади, і ми щиро співчуваємо родинам загиблих.</description>
+    </item>
+    <item>
+      <title>Демо: повтор тексту DT-01 з іншим заголовком</title>
+      <link>http://localhost:8001/items/dt-18.html</link>
+      <guid isPermaLink="true">http://localhost:8001/items/dt-18.html</guid>
+      <pubDate>Tue, 20 Oct 2026 22:43:17 +0000</pubDate>
+      <description>Усі вже давно зрозуміли правду, і тільки наївні досі вірять офіційним заявам. Анонімні експерти попереджають: якщо нічого не зробити просто зараз, місто чекає справжня катастрофа. Ці жалюгідні брехуни знову намагаються приховати від вас жахливу реальність!</description>
+    </item>
+    <item>
+      <title>Демо: той самий текст DT-01 з іншого посилання</title>
+      <link>http://localhost:8001/items/dt-01-copy.html</link>
+      <guid isPermaLink="true">http://localhost:8001/items/dt-01-copy.html</guid>
+      <pubDate>Tue, 20 Oct 2026 22:45:17 +0000</pubDate>
+      <description>Усі вже давно зрозуміли правду, і тільки наївні досі вірять офіційним заявам. Анонімні експерти попереджають: якщо нічого не зробити просто зараз, місто чекає справжня катастрофа. Ці жалюгідні брехуни знову намагаються приховати від вас жахливу реальність!</description>
+    </item>
+    <item>
+      <title>Демо: майже-дублікат DT-01</title>
+      <link>http://localhost:8001/items/dt-19.html</link>
+      <guid isPermaLink="true">http://localhost:8001/items/dt-19.html</guid>
+      <pubDate>Tue, 20 Oct 2026 22:47:17 +0000</pubDate>
+      <description>Усі вже давно зрозуміли правду — і лише наївні досі вірять офіційним заявам. Анонімні експерти попереджають: якщо нічого не зробити негайно, місто чекає справжня катастрофа. Ці жалюгідні брехуни знову приховують від вас жахливу реальність!</description>
+    </item>
+  </channel>
+</rss>

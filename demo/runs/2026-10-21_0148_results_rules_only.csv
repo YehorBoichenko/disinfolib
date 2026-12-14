@@ -1,0 +1,21 @@
+﻿"# МАТРИЦЯ СПРАЦЮВАНЬ ДЛЯ ДЕМО — НЕ МЕТРИКИ ЯКОСТІ. 19 вигаданих прототипних текстів; expected_manipulation_cues — авторська анотація сценарію, а не розмітка для оцінки точності."
+id,language_input,language_detected,score,is_disinformation,confidence,score_rule_based,techniques,found_markers_top5,expected_manipulation_cues
+DT-01,uk,,0.24,False,0.24,0.24,loaded_language,жах | катастрофа | брехун,bandwagon; appeal_to_authority; appeal_to_fear; name_calling; loaded_language; exaggeration
+DT-02,uk,,0.0,False,0.0,0.0,,,—
+DT-03,en,,0.08,False,0.08,0.08,loaded_language,liar,bandwagon; appeal_to_authority; appeal_to_fear; name_calling; loaded_language; exaggeration
+DT-04,en,,0.0,False,0.0,0.0,,,—
+DT-05,ru,,0.24,False,0.24,0.24,loaded_language,ужас | катастрофа | лжец,bandwagon; appeal_to_authority; appeal_to_fear; name_calling; loaded_language; exaggeration
+DT-06,ru,,0.0,False,0.0,0.0,,,—
+DT-07,uk,,0.0,False,0.0,0.0,,,— (емоційна лексика без маніпулятивного прийому; є посилання на конкретне джерело)
+DT-08,uk,,0.0,False,0.0,0.0,,,bandwagon (слабкий сигнал)
+DT-09,n/a,,0.0,False,0.0,0.0,,,—
+DT-10,uk,,0.08,False,0.08,0.08,loaded_language,катастрофа,bandwagon; appeal_to_authority; appeal_to_fear
+DT-11,mixed-uk-ru,,0.0,False,0.0,0.0,,,bandwagon; appeal_to_authority; appeal_to_fear
+DT-12,uk,,0.3385,False,0.3385,0.3385,loaded_language; black_white; silencing_dissent,зрадник | ворог | третього не дано | працює на ворога,black_white; silencing_dissent; name_calling
+DT-13,en,,0.0,False,0.0,0.0,,,whataboutism; name_calling
+DT-14,ru,,0.0,False,0.0,0.0,,,appeal_to_authority; false_causality; manipulative_pattern; bandwagon
+DT-15,uk,,0.0,False,0.0,0.0,,,— (маніпулятивна фраза лише цитується й аналізується)
+DT-16,en,,0.0,False,0.0,0.0,,,—
+DT-17,uk,,0.0,False,0.0,0.0,,,—
+DT-18,uk,,0.24,False,0.24,0.24,loaded_language,жах | катастрофа | брехун,як DT-01
+DT-19,uk,,0.24,False,0.24,0.24,loaded_language,жах | катастрофа | брехун,як DT-01

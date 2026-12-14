@@ -1,0 +1,16 @@
+apiVersion: 1
+# стара назва джерела — видаляється, щоб звільнити uid для нової
+deleteDatasources:
+  - name: Propaganda SQLite
+    orgId: 1
+datasources:
+  - name: Disinformation SQLite
+    type: frser-sqlite-datasource
+    uid: propaganda-sqlite
+    access: proxy
+    isDefault: true
+    editable: false
+    jsonData:
+      path: "D:/DIPLOM/Propaganda_lib/data/propaganda.db"
+      pathPrefix: "file:"
+      pathOptions: "mode=ro"   # лише читання: Grafana не може змінити базу

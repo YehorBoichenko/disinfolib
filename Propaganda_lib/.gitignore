@@ -1,0 +1,109 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+venv/
+ENV/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment variables
+.env
+.env.local
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Models
+models/*.pkl
+models/*.pt
+models/*.pth
+models/*.h5
+models/*.onnx
+
+# Data
+data/
+*.csv
+*.json
+*.parquet
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+data/
+
+# Telegram session files
+*.session
+*.session-journal
+
+# Docker volumes
+volumes/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# React build
+/src/frontend/build
+/src/frontend/.pnp
+.pnp.js
+
+# Testing
+coverage/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS
+.DS_Store
+Thumbs.db
+nul
+
+# Temporary files
+*.tmp
+temp/
+tmp/
+
+# Backup files
+*.bak
+*.backup
+
+# Certificates and keys
+*.pem
+*.key
+*.crt
+
+# Grafana plugins (встановлюються grafana_setup.bat)
+grafana/plugins/

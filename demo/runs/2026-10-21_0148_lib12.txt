@@ -1,0 +1,8 @@
+# 2026-10-21 01:48:19  cmd: python demo/demo_disinfolib.py demo/demo_test_data.jsonl --lib12
+LIB-12: формули ансамблю (поріг 0.35)
+  A: оцінки=[0.6, 0.4] -> score=0.58 (очік. 0.58), is_disinformation=True (очік. True), confidence=0.96 (очік. 0.96)  OK
+  B: оцінки=[0.6, 0.2] -> score=0.4 (очік. 0.4), is_disinformation=True (очік. True), confidence=0.84 (очік. 0.84)  OK
+  C: оцінки=[0.3, 0.0] -> score=0.3 (очік. 0.3), is_disinformation=False (очік. False), confidence=0.3 (очік. 0.3)  OK
+  D: оцінки=[0.6, 0.5, 0.2] -> score=0.4333 (очік. 0.4333), is_disinformation=True (очік. True), confidence=0.8844 (очік. 0.8844)  OK
+  E: оцінки=[0.68, 0.0] -> score=0.68 (очік. 0.68), is_disinformation=True (очік. True), confidence=0.65 (очік. 0.65)  OK
+# exit=0

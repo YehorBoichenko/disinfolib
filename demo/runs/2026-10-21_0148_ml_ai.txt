@@ -1,0 +1,35 @@
+# 2026-10-21 01:50:41  cmd: python demo/demo_disinfolib.py demo/demo_test_data.jsonl --ai-key-env GEMINI_API_KEY --ai-provider gemini
+AI: провайдер=gemini, ключ GEMINI_API_KEY знайдено
+Детектори: ['rule_based', 'ml', 'ai']
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights:  10%|▉         | 20/202 [00:00<00:00, 189.18it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 1340.34it/s]
+AIDetector: помилка API [gemini]: Client error '404 Not Found' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=***REDACTED***'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+Traceback (most recent call last):
+  File "D:\DIPLOM\disinfolib\disinfolib\analysis\detectors\ai_detector.py", line 172, in detect
+    return self._call_api(text)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "D:\DIPLOM\disinfolib\disinfolib\analysis\detectors\ai_detector.py", line 195, in _call_api
+    raw = self._call_gemini(truncated)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DIPLOM\disinfolib\disinfolib\analysis\detectors\ai_detector.py", line 232, in _call_gemini
+    response.raise_for_status()
+  File "D:\DIPLOM\Propaganda_lib\venv\Lib\site-packages\httpx\_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '404 Not Found' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=***REDACTED***'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+AIDetector: помилка API [gemini]: Client error '404 Not Found' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=***REDACTED***'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+Traceback (most recent call last):
+  File "D:\DIPLOM\disinfolib\disinfolib\analysis\detectors\ai_detector.py", line 172, in detect
+    return self._call_api(text)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "D:\DIPLOM\disinfolib\disinfolib\analysis\detectors\ai_detector.py", line 195, in _call_api
+    raw = self._call_gemini(truncated)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DIPLOM\disinfolib\disinfolib\analysis\detectors\ai_detector.py", line 232, in _call_gemini
+    response.raise_for_status()
+  File "D:\DIPLOM\Propaganda_lib\venv\Lib\site-packages\httpx\_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '404 Not Found' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=***REDACTED***'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+# exit=127  finished 01:52:08

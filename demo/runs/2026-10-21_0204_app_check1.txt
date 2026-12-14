@@ -1,0 +1,15 @@
+# 2026-10-21 02:04:51 перевірка демо-застосунку, цикл 1 (база demo/app_env/data/propaganda.db)
+записів у базі: 7
+dt-01-copy.html  id=0b7173a57b1a2ca2 score=0.595   is_propaganda=True  priority=critical det={"rule_based": 0.24, "ml": 0.95} ai=0.62
+dt-01.html       id=7daf81f5ec82a52e score=0.595   is_propaganda=True  priority=critical det={"rule_based": 0.24, "ml": 0.95} ai=0.62
+dt-02.html       id=d9ea74531f08bf11 score=0.0     is_propaganda=False priority=low      det={"rule_based": 0.0, "ml": 0.0} ai=0.0
+dt-03.html       id=ca513aa2d9ad8448 score=0.648   is_propaganda=True  priority=critical det={"rule_based": 0.176, "ml": 0.95} ai=0.72
+dt-07.html       id=2433425dbe6a120b score=0.108   is_propaganda=False priority=low      det={"rule_based": 0.0, "ml": 0.0} ai=0.12
+dt-18.html       id=6251477f08be71ac score=0.595   is_propaganda=True  priority=critical det={"rule_based": 0.24, "ml": 0.95} ai=0.62
+dt-19.html       id=73e9052623a31e70 score=0.648   is_propaganda=True  priority=critical det={"rule_based": 0.24, "ml": 0.95} ai=0.72
+дашборд HTTP 200, заголовків «Демо»/«Demo» на сторінці: 7
+картка dt-01: HTTP 200, заголовок на сторінці: True, присутній на дашборді: True
+картка dt-02: HTTP 200, заголовок на сторінці: True, присутній на дашборді: True
+картка dt-03: HTTP 200, заголовок на сторінці: True, присутній на дашборді: True
+картка dt-07: HTTP 200, заголовок на сторінці: True, присутній на дашборді: True
+DT-01 > DT-02: 0.595 > 0.0 => True

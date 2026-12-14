@@ -1,0 +1,120 @@
+# 2026-10-21 01:48:37  cmd: python demo/demo_disinfolib.py demo/demo_test_data.jsonl --all --rules-only --out demo/runs/2026-10-21_0148_results_rules_only.csv
+Детектори: ['rule_based']
+МАТРИЦЯ СПРАЦЮВАНЬ ДЛЯ ДЕМО — НЕ МЕТРИКИ ЯКОСТІ. 19 вигаданих прототипних текстів; expected_manipulation_cues — авторська анотація сценарію, а не розмітка для оцінки точності.
+
+[DT-01] lang(передано на вхід)=uk score=0.24 is_disinformation=False confidence=0.24
+  detector_scores={'rule_based': 0.24}
+  techniques=['loaded_language']
+  found_markers=['жах', 'катастрофа', 'брехун']
+  анотація сценарію (не прогноз): bandwagon; appeal_to_authority; appeal_to_fear; name_calling; loaded_language; exaggeration
+
+[DT-02] lang(передано на вхід)=uk score=0.0 is_disinformation=False confidence=0.0
+  detector_scores={'rule_based': 0.0}
+  techniques=[]
+  found_markers=[]
+  анотація сценарію (не прогноз): —
+
+[DT-03] lang(передано на вхід)=en score=0.08 is_disinformation=False confidence=0.08
+  detector_scores={'rule_based': 0.08}
+  techniques=['loaded_language']
+  found_markers=['liar']
+  анотація сценарію (не прогноз): bandwagon; appeal_to_authority; appeal_to_fear; name_calling; loaded_language; exaggeration
+
+[DT-04] lang(передано на вхід)=en score=0.0 is_disinformation=False confidence=0.0
+  detector_scores={'rule_based': 0.0}
+  techniques=[]
+  found_markers=[]
+  анотація сценарію (не прогноз): —
+
+[DT-05] lang(передано на вхід)=ru score=0.24 is_disinformation=False confidence=0.24
+  detector_scores={'rule_based': 0.24}
+  techniques=['loaded_language']
+  found_markers=['ужас', 'катастрофа', 'лжец']
+  анотація сценарію (не прогноз): bandwagon; appeal_to_authority; appeal_to_fear; name_calling; loaded_language; exaggeration
+
+[DT-06] lang(передано на вхід)=ru score=0.0 is_disinformation=False confidence=0.0
+  detector_scores={'rule_based': 0.0}
+  techniques=[]
+  found_markers=[]
+  анотація сценарію (не прогноз): —
+
+[DT-07] lang(передано на вхід)=uk score=0.0 is_disinformation=False confidence=0.0
+  detector_scores={'rule_based': 0.0}
+  techniques=[]
+  found_markers=[]
+  анотація сценарію (не прогноз): — (емоційна лексика без маніпулятивного прийому; є посилання на конкретне джерело)
+
+[DT-08] lang(передано на вхід)=uk score=0.0 is_disinformation=False confidence=0.0
+  detector_scores={'rule_based': 0.0}
+  techniques=[]
+  found_markers=[]
+  анотація сценарію (не прогноз): bandwagon (слабкий сигнал)
+
+[DT-09] lang(передано на вхід)=uk score=0.0 is_disinformation=False confidence=0.0
+  detector_scores={'rule_based': 0.0}
+  techniques=[]
+  found_markers=[]
+  анотація сценарію (не прогноз): —
+
+[DT-10] lang(передано на вхід)=uk score=0.08 is_disinformation=False confidence=0.08
+  detector_scores={'rule_based': 0.08}
+  techniques=['loaded_language']
+  found_markers=['катастрофа']
+  анотація сценарію (не прогноз): bandwagon; appeal_to_authority; appeal_to_fear
+
+[DT-11] lang(передано на вхід)=uk score=0.0 is_disinformation=False confidence=0.0
+  detector_scores={'rule_based': 0.0}
+  techniques=[]
+  found_markers=[]
+  анотація сценарію (не прогноз): bandwagon; appeal_to_authority; appeal_to_fear
+
+[DT-12] lang(передано на вхід)=uk score=0.3385 is_disinformation=False confidence=0.3385
+  detector_scores={'rule_based': 0.3385}
+  techniques=['loaded_language', 'black_white', 'silencing_dissent']
+  found_markers=['зрадник', 'ворог', 'третього не дано', 'працює на ворога']
+  анотація сценарію (не прогноз): black_white; silencing_dissent; name_calling
+
+[DT-13] lang(передано на вхід)=en score=0.0 is_disinformation=False confidence=0.0
+  detector_scores={'rule_based': 0.0}
+  techniques=[]
+  found_markers=[]
+  анотація сценарію (не прогноз): whataboutism; name_calling
+
+[DT-14] lang(передано на вхід)=ru score=0.0 is_disinformation=False confidence=0.0
+  detector_scores={'rule_based': 0.0}
+  techniques=[]
+  found_markers=[]
+  анотація сценарію (не прогноз): appeal_to_authority; false_causality; manipulative_pattern; bandwagon
+
+[DT-15] lang(передано на вхід)=uk score=0.0 is_disinformation=False confidence=0.0
+  detector_scores={'rule_based': 0.0}
+  techniques=[]
+  found_markers=[]
+  анотація сценарію (не прогноз): — (маніпулятивна фраза лише цитується й аналізується)
+
+[DT-16] lang(передано на вхід)=en score=0.0 is_disinformation=False confidence=0.0
+  detector_scores={'rule_based': 0.0}
+  techniques=[]
+  found_markers=[]
+  анотація сценарію (не прогноз): —
+
+[DT-17] lang(передано на вхід)=uk score=0.0 is_disinformation=False confidence=0.0
+  detector_scores={'rule_based': 0.0}
+  techniques=[]
+  found_markers=[]
+  анотація сценарію (не прогноз): —
+
+[DT-18] lang(передано на вхід)=uk score=0.24 is_disinformation=False confidence=0.24
+  detector_scores={'rule_based': 0.24}
+  techniques=['loaded_language']
+  found_markers=['жах', 'катастрофа', 'брехун']
+  анотація сценарію (не прогноз): як DT-01
+
+[DT-19] lang(передано на вхід)=uk score=0.24 is_disinformation=False confidence=0.24
+  detector_scores={'rule_based': 0.24}
+  techniques=['loaded_language']
+  found_markers=['жах', 'катастрофа', 'брехун']
+  анотація сценарію (не прогноз): як DT-01
+
+Збережено: demo/runs/2026-10-21_0148_results_rules_only.csv (19 рядків)
+# exit=0

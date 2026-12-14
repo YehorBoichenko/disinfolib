@@ -1,0 +1,115 @@
+# Конфігурація системи виявлення пропаганди
+
+data_sources:
+  poll_interval_seconds: 300
+  max_articles_per_source: 30
+  rss_sources:
+    - name: "Google News"
+      url: "https://news.google.com/rss/search?q=ukraine&hl=uk&gl=UA&ceid=UA:uk"
+    - name: "Укрправда"
+      url: "https://www.pravda.com.ua/rss/"
+    - name: "УНІАН"
+      url: "https://rss.unian.net/site/news_ukr.rss"
+    - name: "НВ"
+      url: "https://nv.ua/rss/all.xml"
+    - name: "Суспільне"
+      url: "https://suspilne.media/rss/all.rss"
+    - name: "Економічна правда"
+      url: "https://www.epravda.com.ua/rss/"
+    - name: "Європейська правда"
+      url: "https://www.eurointegration.com.ua/rss/"
+    - name: "Телеканал 24"
+      url: "https://24tv.ua/rss/all.xml"
+    - name: "ТСН"
+      url: "https://tsn.ua/rss/full.rss"
+    - name: "Інтерфакс-Україна"
+      url: "https://ua.interfax.com.ua/news/last.rss"
+    - name: "Укрінформ"
+      url: "https://www.ukrinform.ua/rss/block-lastnews"
+    - name: "Gazeta.ua"
+      url: "https://gazeta.ua/rss"
+    - name: "Детектор медіа"
+      url: "https://detector.media/rss/"
+    - name: "Цензор.НЕТ"
+      url: "https://censor.net/includes/news_uk.xml"
+    - name: "РБК-Україна"
+      url: "https://www.rbc.ua/static/rss/all.ukr.rss.xml"
+    - name: "BBC Україна"
+      url: "https://feeds.bbci.co.uk/ukrainian/rss.xml"
+    - name: "DW Україна"
+      url: "https://rss.dw.com/xml/rss-ukr-all"
+    # Англомовні джерела (мова визначається автоматично — "en")
+    - name: "Google News (EN)"
+      url: "https://news.google.com/rss/search?q=ukraine&hl=en-US&gl=US&ceid=US:en"
+    - name: "Kyiv Independent"
+      url: "https://kyivindependent.com/news-archive/rss/"
+    - name: "Ukrainska Pravda (EN)"
+      url: "https://www.pravda.com.ua/eng/rss/"
+    - name: "Ukrinform (EN)"
+      url: "https://www.ukrinform.net/rss/block-lastnews"
+    - name: "UNIAN (EN)"
+      url: "https://rss.unian.net/site/news_eng.rss"
+    - name: "Kyiv Post"
+      url: "https://www.kyivpost.com/feed"
+    - name: "Euromaidan Press"
+      url: "https://euromaidanpress.com/feed/"
+    - name: "Interfax-Ukraine (EN)"
+      url: "https://en.interfax.com.ua/news/last.rss"
+    - name: "BBC News Europe"
+      url: "https://feeds.bbci.co.uk/news/world/europe/rss.xml"
+    - name: "The Guardian Ukraine"
+      url: "https://www.theguardian.com/world/ukraine/rss"
+
+  # Telegram-канали. Потрібні TELEGRAM_API_ID / TELEGRAM_API_HASH / TELEGRAM_PHONE у .env
+  # і одноразова авторизація через telegram_login.bat (див. INSTALL.md)
+  telegram:
+    enabled: true
+    poll_interval_seconds: 120   # як часто перевіряти нові пости
+    messages_per_channel: 20     # скільки останніх постів читати з кожного каналу за раз
+    channels:                    # публічні канали, username з @ або без
+      - "@uniannet"
+      - "@ukrpravda_news"
+      - "@suspilnenews"
+      - "@TCH_channel"
+      - "@novinach"
+      - "@nvua_official"
+      - "@korrespondentnet"
+      - "@hromadske_ua"
+      - "@bbcukrainian"
+      - "@RBC_ua_news"
+      - "@operativnoZSU"
+      - "@stranaua"
+      - "@UkraineNow"
+      # Мережа «Труха» (національний + обласні канали)
+      - "@truexanewsua"
+      - "@truexakyiv"
+      - "@truexakharkiv"
+      - "@truexadnepr"
+      - "@lvivtruexa"
+      - "@truexapoltava"
+      - "@truexazaporozie"
+      - "@odesatruexa"
+      - "@truexakropivnicky"
+
+alerts:
+  # Алерти в Telegram-бот. Потрібні TELEGRAM_BOT_TOKEN і TELEGRAM_ALERT_CHAT_ID у .env
+  # (без них алерти вимкнені). Див. INSTALL.md, розділ 11.
+  telegram:
+    enabled: true
+    min_priority: "critical"               # critical | high | medium | low
+    dashboard_url: "http://localhost:8000" # для посилання «Картка статті» в повідомленні
+
+api:
+  host: "0.0.0.0"
+  port: 8000
+  cors_origins:
+    - "http://localhost:3000"
+    - "http://localhost:8080"
+
+logging:
+  level: "INFO"
+  file:
+    enabled: false
+    path: "logs"
+    max_bytes: 10485760
+    backup_count: 5
