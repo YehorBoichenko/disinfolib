@@ -8,11 +8,11 @@ __pycache__/
 *.pyc
 .idea/
 # databases & logs
-*.db
 *.db-shm
 *.db-wal
 *.log
 # grafana runtime/binary plugins
-data/
+/data/
 Propaganda_lib/grafana/plugins/
-Propaganda_lib/data/
+Propaganda_lib/data/*
+!Propaganda_lib/data/*.db
